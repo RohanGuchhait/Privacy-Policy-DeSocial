@@ -78,7 +78,7 @@
 <body>
   <main>
     <h1>Privacy Policy for DeSocial</h1>
-    <p class="updated">Effective Date: December 14, 2026</p>
+    <p class="updated">Effective Date: December 15, 2026</p>
 
     <p>
       This Privacy Policy explains how <strong>DeSocial</strong> ("the App", developed by Rohan Guchhait)
@@ -95,7 +95,7 @@
       All app settings and user data are stored locally on your device, including:
     </p>
     <ul>
-      <li>Shield filter settings and playback speed preferences.</li>
+      <li>Shield filter settings, cached CSS filter stylesheets, and playback speed preferences.</li>
       <li>Smart Timer limits, active usage counters, and cooldown state.</li>
       <li>Content Blocker entries (blocked channels, videos, and title keywords).</li>
       <li>Custom platforms added by you and cached website icons (favicons).</li>
@@ -104,8 +104,8 @@
     <h2>2. Third-Party Websites &amp; WebView Data</h2>
     <p>
       DeSocial functions as a distraction-free web container using Android WebView to load third-party
-      websites. When you visit or sign
-      in to those websites, your activity is governed directly by each website's own privacy policy and terms.
+      websites. When you visit or sign in to those websites, your activity is governed directly by each
+      website's own privacy policy and terms.
     </p>
     <p>
       Cookies, cache, and site storage created by those websites remain on your device inside WebView. You can
@@ -119,6 +119,7 @@
       identifiers:
     </p>
     <ul>
+      <li><strong>CSS Filter Updates:</strong> Downloading updated static CSS filter stylesheets over HTTPS when you open the App or tap Sync Filters, using standard HTTP caching headers (<code>ETag</code> / <code>If-None-Match</code>). No user or device identifiers are sent.</li>
       <li><strong>Website Icons:</strong> Fetching favicons for websites you add to the App.</li>
       <li><strong>Trusted Time Check:</strong> Reading standard HTTP server <code>Date</code> headers to keep the Smart Timer's anti-tampering clock accurate.</li>
     </ul>
@@ -145,7 +146,7 @@
 
     <h2>5. App Permissions</h2>
     <ul>
-      <li><strong>Internet (<code>INTERNET</code>):</strong> Required to load websites in WebView, fetch site icons, verify network time for the Smart Timer, and load optional rewarded ads.</li>
+      <li><strong>Internet (<code>INTERNET</code>):</strong> Required to load websites in WebView, sync updated CSS filters, fetch site icons, verify network time for the Smart Timer, and load optional rewarded ads.</li>
       <li><strong>Install Shortcuts (<code>INSTALL_SHORTCUT</code>):</strong> Used only when you choose to pin a platform shortcut to your home screen.</li>
     </ul>
 
